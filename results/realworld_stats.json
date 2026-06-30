@@ -1,0 +1,34 @@
+{
+  "num_scenes": 20,
+  "num_tracks": 649,
+  "speed_ms": {
+    "mean": 6.968,
+    "std": 3.362,
+    "p5": 2.249,
+    "p50": 6.713,
+    "p95": 12.642,
+    "mean_kmh": 25.1
+  },
+  "vehicle_speed_ms": {
+    "mean": 6.939,
+    "std": 6.278,
+    "p5": 0.023,
+    "p50": 6.364,
+    "p95": 18.343,
+    "mean_kmh": 25.0
+  },
+  "following_dist_m": {
+    "mean": 4.953,
+    "std": 3.293,
+    "p5": 1.155,
+    "p50": 4.65,
+    "p95": 11.35,
+    "p10": 1.41
+  },
+  "lane_change_rate_per_s": {
+    "mean": 0.09922,
+    "std": 0.20441
+  },
+  "dataset": "kitti",
+  "data_root": "datasets/data/kitti"
+}
