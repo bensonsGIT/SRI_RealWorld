@@ -62,7 +62,21 @@ Expected path: `datasets/data/kitti/tracking/training/label_02/`
 ### NuScenes
 Download from [nuscenes.org](https://www.nuscenes.org/nuscenes) (`v1.0-mini` works for testing).
 Expected path: `datasets/data/nuscenes/v1.0-mini/`
-Requires: `pip install nuscenes-devkit`
+
+> **Note:** `nuscenes-devkit` pins older `numpy`/`matplotlib` that conflict with this
+> project's main pins, so it lives in `requirements-datasets.txt` and must be installed
+> in a **separate** environment. Extraction and training communicate only through the
+> generated `results/realworld_stats.json`, so they never need to coexist:
+>
+> ```bash
+> python -m venv .venv-datasets
+> source .venv-datasets/bin/activate
+> pip install -r requirements-datasets.txt
+> python -m datasets.behavioral_stats --dataset nuscenes --data-root datasets/data/nuscenes
+> deactivate   # switch back to the main env for calibration + training
+> ```
+>
+> KITTI and Cityscapes need nothing beyond the main `requirements.txt` (numpy + Pillow).
 
 ### Cityscapes
 Download from [cityscapes-dataset.com](https://www.cityscapes-dataset.com/).

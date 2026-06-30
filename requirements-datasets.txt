@@ -1,0 +1,19 @@
+# Optional dependencies for real-world dataset extraction (datasets/ package).
+#
+# IMPORTANT: nuscenes-devkit pins older numpy/matplotlib that CONFLICT with the
+# modern versions in the main requirements.txt. Install this in a SEPARATE
+# virtual environment, run the extraction step to produce results/*.json, then
+# switch back to the main env for training. The two steps share data only via
+# the JSON file, so they never need to be installed together.
+#
+#   python -m venv .venv-datasets
+#   source .venv-datasets/bin/activate
+#   pip install -r requirements-datasets.txt
+#   python -m datasets.behavioral_stats --dataset nuscenes --data-root datasets/data/nuscenes
+#   deactivate   # then use the main env for training
+#
+# KITTI and Cityscapes loaders do NOT need nuscenes-devkit — they only use
+# numpy and Pillow, which are already in the main requirements.txt. You only
+# need this file if you want to extract stats from NuScenes specifically.
+
+nuscenes-devkit>=1.1.11

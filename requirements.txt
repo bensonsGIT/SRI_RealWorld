@@ -34,7 +34,8 @@ tensorboard-data-server==0.7.2
 torch==2.12.0
 typing_extensions==4.15.0
 Werkzeug==3.1.8
-# Real-world dataset dependencies
-nuscenes-devkit>=1.1.11
-opencv-python>=4.8.0
-tqdm>=4.66.0
+
+# Real-world dataset support is OPTIONAL and lives in requirements-datasets.txt.
+# nuscenes-devkit pins older numpy/matplotlib that conflict with the versions
+# above, so install it in a SEPARATE environment (see README "Dataset Setup").
+# KITTI and Cityscapes loaders need nothing beyond numpy + Pillow (already above).
