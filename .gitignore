@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+logs/
+*.zip
+training_output.log
+training.pid
+results/latest_metrics.png
+# Dataset raw files — download separately per README
+datasets/data/

@@ -1,0 +1,15 @@
+{
+  "mean_reward": 2919.87,
+  "mean_length": 4000.0,
+  "crash_rate": 0.0,
+  "avg_speed_kmh": 91.08,
+  "seeds": [
+    0,
+    7,
+    42,
+    102
+  ],
+  "reward_version": "v0_minimal",
+  "env_policy_frequency": 10,
+  "train_steps": 500000
+}
